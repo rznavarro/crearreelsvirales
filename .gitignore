@@ -1,0 +1,14 @@
+# generated output, never code
+videos/
+*.mp4
+*.wav
+*.mp3
+frames/
+stills/
+out/
+work/*.json
+node_modules/
+web/lib/
+web/toon.js
+web/toonbase.js
+web/main.js
